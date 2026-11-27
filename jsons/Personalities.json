@@ -1,5 +1,5 @@
 [
-         {
+  {
     "name": "Nicholas",
     "production": 5,
     "food": 5,
@@ -54,8 +54,8 @@
       "Rationalism": 7,
       "Freedom": 1,
       "Autocracy": 2,
-      "Order": 1,
-    },
+      "Order": 1
+    }
   },
   {
     "name": "George",
@@ -83,7 +83,7 @@
       "Rationalism": 8,
       "Freedom": 4,
       "Autocracy": 2,
-      "Order": 1,
+      "Order": 1
     }
   },
   {
@@ -112,8 +112,8 @@
       "Rationalism": 5,
       "Freedom": 5,
       "Autocracy": 2,
-      "Order": 3,
-    },
+      "Order": 3
+    }
   },
   {
     "name": "Charles",
@@ -141,8 +141,8 @@
       "Rationalism": 3,
       "Freedom": 2,
       "Autocracy": 1,
-      "Order": 2,
-    },
+      "Order": 2
+    }
   },
   {
     "name": "Mehmed",
@@ -170,10 +170,10 @@
       "Rationalism": 3,
       "Freedom": 3,
       "Autocracy": 1,
-      "Order": 2,
-    },
+      "Order": 2
+    }
   },
-     {
+  {
     "name": "Vector",
     "production": 5,
     "food": 4,
@@ -199,7 +199,7 @@
       "Rationalism": 3,
       "Freedom": 2,
       "Autocracy": 3,
-      "Order": 1,
-    },
-    },
+      "Order": 1
+    }
+  }
 ]
