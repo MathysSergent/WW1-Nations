@@ -8,7 +8,7 @@
 
 		 "personality": "Wilhelm II",
 
-                 "style": "Germanic",
+                 "style": "George",
 
                  "leaderName": "Kaiser Wilhelm II", 
 
@@ -370,7 +370,7 @@
 
                         "name": "The Kingdom of Bulgaria",
 
-		        "personality": "Germanic",
+		        "personality": "George",
 
                         "style": "Mediterranean",
 
@@ -421,7 +421,7 @@
 
                         "name": "The United States",
 
-		        "personality": "Maritime",
+		        "personality": "George",
 
                         "leaderName": "Thomas Woodrow Wilson",
 
@@ -472,7 +472,7 @@
 
                         "name": "The Commonwealth of Australia",
 
-		        "personality": "Puppet",
+		        "personality": "George",
 
                         "leaderName": "Andrew Fisher",
 
@@ -523,7 +523,7 @@
 
                         "name": "The Kingdom of Belgium",
 
-		        "personality": "Cultured",
+		        "personality": "George",
 
                         "leaderName": "King Albert I",
 
@@ -569,7 +569,7 @@
 
                         "name": "The Dominion of Canada",
 
-		        "personality": "Puppet",
+		        "personality": "George",
 
                         "leaderName": "Wilfrid Laurier",
 
@@ -613,7 +613,7 @@
 
                         "name": "The British Raj",
 
-		        "personality": "Puppet",
+		        "personality": "George",
 
                         "style": "South Asian",
 
@@ -666,7 +666,7 @@
 
                         "name": "The First Portuguese Republic",
 
-		        "personality": "Maritime",
+		        "personality": "George",
 
                         "leaderName": "Manuel de Arriaga",
 
@@ -715,7 +715,7 @@
 
                         "name": "The Dominion of New Zealand",
 
-		        "personality": "Puppet",
+		        "personality": "George",
 
                         "leaderName": "William Massey",
 
@@ -764,7 +764,7 @@
 
                         "name": "The Kingdom of Romania",
 
-		        "personality": "Dominant",
+		        "personality": "George",
 
                         "style": "Slavic",
 
@@ -813,7 +813,7 @@
 
                         "name": "The Empire of Japan",
 
-		        "personality": "Dominant",
+		        "personality": "George",
 
                         "style": "East Asian",
 
@@ -864,7 +864,7 @@
 
                         "name": "The Red Army",
 
-		        "personality": "Revolutionary",
+		        "personality": "George",
 
                         "style": "Slavic",
 
@@ -915,7 +915,7 @@
 
                         "name": "The Kingdom of Greece",
 
-                        "style": "Mediterranean",
+                        "style": "George",
 
                         "leaderName": "Eleftherios Venizelos",
 
@@ -964,7 +964,7 @@
 
                         "name": "The Republic of Brazil",
 
-		        "personality": "Maritime",
+		        "personality": "George",
 
                         "leaderName": "Venceslau Brás",
 
@@ -1013,7 +1013,7 @@
 
                         "name": "The Kingdom of Serbia",
 
-		        "personality": "Revolutionary",
+		        "personality": "George",
 
                         "style": "Mediterranean",
 
@@ -1063,7 +1063,7 @@
 
                         "name": "Armenian Resistance",
 
-		        "personality": "Revolutionary",
+		        "personality": "George",
 
                         "style": "Mesopotamian",
 
@@ -1111,7 +1111,7 @@
 
                {
                         "name": "The Kingdom of Siam",
-		        "personality": "Puppet",
+		        "personality": "George",
                         "style": "East Asian",
                         "leaderName": "King Rama VI",
                         "adjective": ["Siamese"],
